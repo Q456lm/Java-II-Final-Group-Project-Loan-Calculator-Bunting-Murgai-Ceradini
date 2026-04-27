@@ -1,5 +1,12 @@
 //package groupproject2025;
 // LiveExample 10.2
+/**
+ * Group Members: Rahul Murgai-Diaz, Quint Bunting, Marcus Ceradini
+ * Course: CSC 251 Advanced Java Programming
+ * Date: 04/27/2026
+ *
+ * Sets up the loans and formulas to be used within the TestLoanClass.java file
+ */
 public class Loan {
 	  private double annualInterestRate;
 	  private int numberOfYears;
