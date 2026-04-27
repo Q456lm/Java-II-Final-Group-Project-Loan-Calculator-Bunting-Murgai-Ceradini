@@ -4,7 +4,7 @@
  * Date: 4/27/2026
  *
  * The code takes in the annual interest rate, number of years, loan amount, and extra payment amount.
- * Then it calculates and prints out all the information that comes from an amortization calculator. 
+ * Then it calculates and prints out monthly all the information that comes from an amortization calculator.
  */
 //package groupproject2025;
 // LiveExample 10.1
